@@ -9,7 +9,7 @@ To begin, you will need:
 * A tenant admin who can provide admin consent to required Graph permissions.
 * A Microsoft Bookings admin who can create/modify Bookings resources.
 * A team with the users who will be handling appointment requests. (You can add and remove team members later!)
-* A copy of the Appointment Manager app GitHub repo (TODO: GitHub link)
+* A copy of the [Appointment Manager app GitHub repo](https://github.com/OfficeDev/microsoft-teams-apps-appointment-manager)
 
 # Overview
 The Appointment Manager app for Microsoft Teams requires the following setup steps:
@@ -152,9 +152,9 @@ In this step, you have noted 3 unique values:
 We recommend that you copy these values to a safe location that you can access later. We will need them later.
 
 # <a name="deployAz"></a>Step 3: Deploy to your Azure subscription
-1. Click on the "Deploy to Azure" button below. (TODO: GitHub link)
+1. Click on the "Deploy to Azure" button below.
 
-    [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-company-communicator-app%2Fmaster%2FDeployment%2Fazuredeploy.json)
+    [![Deploy to Azure](https://azuredeploy.net/deploybutton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-appointment-manager%2Fmain%2FDeployment%2Fazuredeploy.json)
 
 1. When prompted, log in to your Azure subscription.
 
@@ -194,7 +194,7 @@ We recommend that you copy these values to a safe location that you can access l
 
 1. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take **up to an hour** for the deployment to finish.
 
-    > Note: If the deployment fails, see the [deployment failure section](https://github.com/OfficeDev/microsoft-teams-company-communicator-app/wiki/Troubleshooting#1-code-deployment-failure) of the Troubleshooting guide. (TODO: GitHub link)
+    > Note: If the deployment fails, see the [deployment failure section](https://github.com/OfficeDev/microsoft-teams-apps-appointment-manager/wiki/Troubleshooting#1-code-deployment-failure) of the Troubleshooting guide.
 
 1. Once the deployment has finished, go to the deployment's "Outputs" tab, and note down the values. We will need them later.
     * **botId:** This is the Microsoft Application ID for the Appointment Manager bot. For the following steps, it will be referred to as `%botId%`.
@@ -206,7 +206,7 @@ We recommend that you copy these values to a safe location that you can access l
 
 1. Ensure that you have the `%botId%` and `%appDomain%` values from the previous step.
 
-    > If you have lost these, see the [botId/appDomain section](https://github.com/OfficeDev/microsoft-teams-company-communicator-app/wiki/Troubleshooting#2-forgetting-the-botId-or-appDomain) of the Troubleshooting guide. (TODO: GitHub link)
+    > If you have lost these, see the [botId/appDomain section](https://github.com/OfficeDev/microsoft-teams-apps-appointment-manager/wiki/Troubleshooting#2-forgetting-the-botId-or-appDomain) of the Troubleshooting guide.
 
 1. Go back to the ["App registrations" blade](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps).
 
